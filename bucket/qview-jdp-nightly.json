@@ -1,16 +1,16 @@
 {
-    "version": "47619792968",
+    "version": "47690925770",
     "description": "Practical and minimal image viewer",
     "homepage": "https://github.com/jdpurcell/qView",
     "license": "GPL-3.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://nightly.link/jdpurcell/qView/workflows/build/master/qView-JDP-2026-12-06.9f4d9e7-Windows_arm64.zip",
-            "hash": "6674971734fb64cfc814dfedafe9f7ff2d86682069a75d368494dcf6f6f098d7"
+            "url": "https://nightly.link/jdpurcell/qView/workflows/build/master/qView-JDP-2026-12-06.f491cd9-Windows_arm64.zip",
+            "hash": "fb5e25e88a8a0fba6285c30fbe6e4f9b9ab623ec83e79b58682b166e5045c3ea"
         },
         "64bit": {
-            "url": "https://nightly.link/jdpurcell/qView/workflows/build/master/qView-JDP-2026-12-06.9f4d9e7-Windows_64.zip",
-            "hash": "867215a492445e1131bd5fe56a2e6675e719920a400dec5845cf5fdbb6dd490b"
+            "url": "https://nightly.link/jdpurcell/qView/workflows/build/master/qView-JDP-2026-12-06.f491cd9-Windows_64.zip",
+            "hash": "1e440f15b571efed4834b5c1646ed3119d76c8402de3e7d5eda55b44d4d5d63e"
         }
     },
     "pre_install": [
