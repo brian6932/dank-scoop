@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/brian6932/Scoop/64bit-v2-v3-v4/schema.json",
-    "version": "20270101-1798807095-0cc359ce9b",
+    "version": "20270101-1798809972-d24e7fb002",
     "description": "Video player based on MPlayer/mplayer2 (builds by zhongfly)",
     "homepage": "https://mpv.io",
     "license": "LGPL-2.1-or-later,GPL-2.0-or-later",
@@ -13,16 +13,16 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-0cc359ce9b/mpv-aarch64-20270101-git-0cc359ce9b.7z",
-            "hash": "ade984ff60d3a578b17833e3c9b77ab946ad4f289a734a75499d22d1ed0dcb85"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-d24e7fb002/mpv-aarch64-20270101-git-d24e7fb002.7z",
+            "hash": "2d05139983d42c4491a822235473135de0a8c67c6f027e8f22b8580235c3f567"
         },
         "64bit-v3": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-0cc359ce9b/mpv-x86_64-v3-20270101-git-0cc359ce9b.7z",
-            "hash": "d1ef3bdfc39291826915aa8403a5407c3d291e115723b237f997bece4eed945b"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-d24e7fb002/mpv-x86_64-v3-20270101-git-d24e7fb002.7z",
+            "hash": "1de92afb38735913246bc4361777b5ecfc486b8ca3c5fae51a7adc5d0cdf7084"
         },
         "64bit": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-0cc359ce9b/mpv-x86_64-20270101-git-0cc359ce9b.7z",
-            "hash": "71aa71df78704513cf9295deb230ab29508ed220cf65a2a4df03f644108baaf8"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2027-01-01-d24e7fb002/mpv-x86_64-20270101-git-d24e7fb002.7z",
+            "hash": "a61c2b9228e5c514903abefd5851bfe0bbf6038fe3f5a30354f832e705fd1a22"
         }
     },
     "pre_install": "Remove-Item \"$dir/updater.bat\"",
