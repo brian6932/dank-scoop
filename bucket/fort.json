@@ -1,20 +1,20 @@
 {
-    "version": "3.23.0",
+    "version": "3.23.1",
     "description": "Fort Firewall for Windows",
     "homepage": "https://github.com/tnodir/fort",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tnodir/fort/releases/download/v3.23.0/FortFirewall-3.23.0-windows10-x86_64.exe",
-            "hash": "f44af26fbc59951325e33a47104fc02ea360816c84f6fda91d84096148bedb31"
+            "url": "https://github.com/tnodir/fort/releases/download/v3.23.1/FortFirewall-3.23.1-windows10-x86_64.exe",
+            "hash": "2a9504792ab1eb8fe3d06a4d369b740ae499288eef8aeb93c7a6efd948ddc745"
         },
         "32bit": {
-            "url": "https://github.com/tnodir/fort/releases/download/v3.23.0/FortFirewall-3.23.0-windows-x86.exe",
-            "hash": "fb0908aad55b9dd399d4250d725c6aea8f46825f4c5da8dc5574cddbb1d5cbc1"
+            "url": "https://github.com/tnodir/fort/releases/download/v3.23.1/FortFirewall-3.23.1-windows-x86.exe",
+            "hash": "466a9a457316b948156a3c61eb7b122a0fd2296fcfd5cf7fa6d5d31b23af0958"
         },
         "arm64": {
-            "url": "https://github.com/tnodir/fort/releases/download/v3.23.0/FortFirewall-3.23.0-windows10-arm64.exe",
-            "hash": "722db4a25db77dad1abc6bd7623e80d291b8558b48d39b35c3799b964a2a77dc"
+            "url": "https://github.com/tnodir/fort/releases/download/v3.23.1/FortFirewall-3.23.1-windows10-arm64.exe",
+            "hash": "1165898befee43b567a770dcb76dd726c07a855909a88a436fcd5110ec66b129"
         }
     },
     "innosetup": true,
