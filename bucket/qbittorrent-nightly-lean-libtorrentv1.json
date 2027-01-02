@@ -1,5 +1,5 @@
 {
-    "version": "52303327408",
+    "version": "53279185599",
     "description": "Free and reliable P2P Bittorent client.",
     "homepage": "https://github.com/qbittorrent/qBittorrent",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/qbittorrent/qBittorrent/workflows/ci_windows.yaml/master/qBittorrent-CI_Windows-x64_libtorrent-2.0.16.zip",
-            "hash": "2e683425361e051d6fce24aed754183288a71baf6de04810660a935152baaf54",
+            "hash": "3c46e244997aa1f6b3fa5341312adc11f1212e28875f842173696b6ed2804910",
             "extract_dir": "qBittorrent"
         }
     },
